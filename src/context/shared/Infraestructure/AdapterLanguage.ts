@@ -15,6 +15,9 @@ export const AdapterLanguage: { [key in TypeLanguage]: ITranslate } = {
       inspireHub: 'Inspira Lab',
       resume: 'Resumen',
       switchTheme: 'Cambiar tema',
+      archiveNotice: 'Versión anterior de este portafolio, en uso de 2024 a febrero de 2026.',
+      archiveLink: 'Ver la versión actual →',
+      archiveUrl: 'https://ismaelhv.com/es/',
     },
     listLanguage: [
       { code: 'es', name: 'Español' },
@@ -85,6 +88,9 @@ export const AdapterLanguage: { [key in TypeLanguage]: ITranslate } = {
       inspireHub: 'Inspire Hub',
       resume: 'Resume',
       switchTheme: 'Switch theme',
+      archiveNotice: 'Previous version of this portfolio, live from 2024 to February 2026.',
+      archiveLink: 'See the current version →',
+      archiveUrl: 'https://ismaelhv.com/',
     },
     listLanguage: [
       { code: 'es', name: 'Spanish' },

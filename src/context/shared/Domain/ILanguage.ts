@@ -27,6 +27,9 @@ interface IGlobal {
   inspireHub: string;
   resume: string;
   switchTheme: string;
+  archiveNotice: string;
+  archiveLink: string;
+  archiveUrl: string;
 }
 
 interface IMasterHome {
